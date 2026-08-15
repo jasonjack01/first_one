@@ -1,0 +1,11 @@
+<RCC>
+    <qresource prefix="/">
+        <file>image/honor_wall.png</file>
+        <file>image/settings.png</file>
+        <file>image/task_collaboration.png</file>
+        <file>image/System_icon.ico</file>
+        <file>image/artist.png</file>
+        <file>image/code.png</file>
+        <file>style/style.qss</file>
+    </qresource>
+</RCC>

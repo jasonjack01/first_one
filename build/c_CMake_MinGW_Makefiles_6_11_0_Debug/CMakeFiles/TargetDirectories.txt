@@ -1,0 +1,9 @@
+C:/Qt/QTproject/3DModel_ManagerSystem/build/c_CMake_MinGW_Makefiles_6_11_0_Debug/CMakeFiles/3DModel_ManagerSystem.dir
+C:/Qt/QTproject/3DModel_ManagerSystem/build/c_CMake_MinGW_Makefiles_6_11_0_Debug/CMakeFiles/edit_cache.dir
+C:/Qt/QTproject/3DModel_ManagerSystem/build/c_CMake_MinGW_Makefiles_6_11_0_Debug/CMakeFiles/rebuild_cache.dir
+C:/Qt/QTproject/3DModel_ManagerSystem/build/c_CMake_MinGW_Makefiles_6_11_0_Debug/CMakeFiles/list_install_components.dir
+C:/Qt/QTproject/3DModel_ManagerSystem/build/c_CMake_MinGW_Makefiles_6_11_0_Debug/CMakeFiles/install.dir
+C:/Qt/QTproject/3DModel_ManagerSystem/build/c_CMake_MinGW_Makefiles_6_11_0_Debug/CMakeFiles/install/local.dir
+C:/Qt/QTproject/3DModel_ManagerSystem/build/c_CMake_MinGW_Makefiles_6_11_0_Debug/CMakeFiles/install/strip.dir
+C:/Qt/QTproject/3DModel_ManagerSystem/build/c_CMake_MinGW_Makefiles_6_11_0_Debug/CMakeFiles/3DModel_ManagerSystem_autogen_timestamp_deps.dir
+C:/Qt/QTproject/3DModel_ManagerSystem/build/c_CMake_MinGW_Makefiles_6_11_0_Debug/CMakeFiles/3DModel_ManagerSystem_autogen.dir

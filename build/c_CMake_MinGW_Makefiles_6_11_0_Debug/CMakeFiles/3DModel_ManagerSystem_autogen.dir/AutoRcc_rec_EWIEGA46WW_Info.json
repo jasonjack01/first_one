@@ -1,0 +1,31 @@
+{
+	"BUILD_DIR" : "C:/Qt/QTproject/3DModel_ManagerSystem/build/c_CMake_MinGW_Makefiles_6_11_0_Debug/3DModel_ManagerSystem_autogen",
+	"CMAKE_BINARY_DIR" : "C:/Qt/QTproject/3DModel_ManagerSystem/build/c_CMake_MinGW_Makefiles_6_11_0_Debug",
+	"CMAKE_CURRENT_BINARY_DIR" : "C:/Qt/QTproject/3DModel_ManagerSystem/build/c_CMake_MinGW_Makefiles_6_11_0_Debug",
+	"CMAKE_CURRENT_SOURCE_DIR" : "C:/Qt/QTproject/3DModel_ManagerSystem",
+	"CMAKE_SOURCE_DIR" : "C:/Qt/QTproject/3DModel_ManagerSystem",
+	"CROSS_CONFIG" : false,
+	"GENERATOR" : "Ninja",
+	"INCLUDE_DIR" : "C:/Qt/QTproject/3DModel_ManagerSystem/build/c_CMake_MinGW_Makefiles_6_11_0_Debug/3DModel_ManagerSystem_autogen/include",
+	"INPUTS" : 
+	[
+		"C:/Qt/QTproject/3DModel_ManagerSystem/style/style.qss",
+		"C:/Qt/QTproject/3DModel_ManagerSystem/image/System_icon.ico",
+		"C:/Qt/QTproject/3DModel_ManagerSystem/image/code.png",
+		"C:/Qt/QTproject/3DModel_ManagerSystem/image/artist.png",
+		"C:/Qt/QTproject/3DModel_ManagerSystem/image/settings.png",
+		"C:/Qt/QTproject/3DModel_ManagerSystem/image/honor_wall.png",
+		"C:/Qt/QTproject/3DModel_ManagerSystem/image/task_collaboration.png"
+	],
+	"LOCK_FILE" : "C:/Qt/QTproject/3DModel_ManagerSystem/build/c_CMake_MinGW_Makefiles_6_11_0_Debug/CMakeFiles/3DModel_ManagerSystem_autogen.dir/AutoRcc_rec_EWIEGA46WW_Lock.lock",
+	"MULTI_CONFIG" : false,
+	"OPTIONS" : [ "--no-zstd", "-name", "rec" ],
+	"OUTPUT_CHECKSUM" : "EWIEGA46WW",
+	"OUTPUT_NAME" : "qrc_rec.cpp",
+	"RCC_EXECUTABLE" : "C:/Qt/6.11.0/mingw_64/bin/rcc.exe",
+	"RCC_LIST_OPTIONS" : [ "--list" ],
+	"SETTINGS_FILE" : "C:/Qt/QTproject/3DModel_ManagerSystem/build/c_CMake_MinGW_Makefiles_6_11_0_Debug/CMakeFiles/3DModel_ManagerSystem_autogen.dir/AutoRcc_rec_EWIEGA46WW_Used.txt",
+	"SOURCE" : "C:/Qt/QTproject/3DModel_ManagerSystem/rec.qrc",
+	"USE_BETTER_GRAPH" : true,
+	"VERBOSITY" : 0
+}
